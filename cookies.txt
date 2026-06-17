@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.preettravels.org	TRUE	/	FALSE	1999999999	ci_session	a%3A5%3A%7Bs%3A10%3A%22session_id%22%3Bs%3A32%3A%222a8546b9486868c0083ea4205f8f7cb7%22%3Bs%3A10%3A%22ip_address%22%3Bs%3A13%3A%2238.254.184.80%22%3Bs%3A10%3A%22user_agent%22%3Bs%3A50%3A%22Mozilla%2F4.5%20%28compatible%3B%20HTTrack%203.0x%3B%20Windows%2098%29%22%3Bs%3A13%3A%22last_activity%22%3Bi%3A1781713062%3Bs%3A9%3A%22user_data%22%3Bs%3A0%3A%22%22%3B%7D782abb0b3ebe7d847aa6c4f2fcbd4f3c61346edd
+
