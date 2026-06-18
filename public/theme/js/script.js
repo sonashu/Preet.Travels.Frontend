@@ -733,10 +733,7 @@ var THEMEMASCOT = {};
 
 
 	// Gsap Text Animations
-	document.addEventListener("DOMContentLoaded", function () {
-		window.addEventListener('load', function(){
-			setTimeout(function() {
-
+	function runHeroSliderAnimations() {
 				// hero-slider
 				if($('.text-split').length) {
 					var txasplit2 = $(".text-split");
@@ -775,16 +772,11 @@ var THEMEMASCOT = {};
 
 					});
 				}
-
-			});
-
-		})
-
-	});
+	}
 
 
 	// Gsap Text Animations
-	function runGsapAnimations() {
+	function runGsapTextAnimations() {
 
 		// Link timelines to scroll position
 		function createScrollTrigger(triggerElement, timeline) {
@@ -863,8 +855,10 @@ var THEMEMASCOT = {};
 		// Avoid flash of unstyled content
 		gsap.set(".text-split", { opacity: 1 });
 	}
-	runGsapAnimations();
 
+		// Run GSAP text and slider animations
+		if (typeof runHeroSliderAnimations === 'function') runHeroSliderAnimations();
+		if (typeof runGsapTextAnimations === 'function') runGsapTextAnimations();
 	}; // Close initThemeScripts
 
   /* ---------------------------------------------------------------------- */
