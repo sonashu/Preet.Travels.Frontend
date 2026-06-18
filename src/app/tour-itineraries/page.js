@@ -114,7 +114,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/himachal-tours">
+					<a href="/tour-itineraries/himachal-tours">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/himachal.jpg" alt="Himachal Tours"/></figure>
 					  </div>
@@ -130,7 +130,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/kashmir-tours">
+					<a href="/tour-itineraries/kashmir-tours">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/kashmir3.jpg" alt="Kashmir Tours"/></figure>
 					  </div>
@@ -146,7 +146,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/ladakh-and-spiti-tours">
+					<a href="/tour-itineraries/ladakh-and-spiti-tours">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/ladakh11.jpg" alt="Ladakh &amp; Spiti Tours"/></figure>
 					  </div>

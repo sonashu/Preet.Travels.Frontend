@@ -97,7 +97,7 @@ export default function Page() {
 				<h1 class="title">Chandigarh One Way</h1>
 				<ul class="page-breadcrumb">
 					<li><a href="/">Home</a></li>
-					<li><a href="/">
+					<li><a href="/one-way-taxi">
 								One Way Taxi</a></li>					<li>Chandigarh One Way</li>
 				</ul>
 			</div>
@@ -115,7 +115,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-delhi-taxi">
+					<a href="/one-way-taxi/chandigarh-one-way/chandigarh-to-delhi-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/delhi8.jpg" alt="Chandigarh to Delhi Taxi"/></figure>
 					  </div>
@@ -132,7 +132,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-manali-taxi">
+					<a href="/one-way-taxi/chandigarh-one-way/chandigarh-to-manali-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/manali6.jpg" alt="Chandigarh to Manali Taxi"/></figure>
 					  </div>
@@ -149,7 +149,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-kasol-taxi">
+					<a href="/one-way-taxi/chandigarh-one-way/chandigarh-to-kasol-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/kasol.jpg" alt="Chandigarh to Kasol Taxi"/></figure>
 					  </div>
@@ -166,7 +166,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-shimla-taxi">
+					<a href="/one-way-taxi/chandigarh-one-way/chandigarh-to-shimla-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/shimla11.jpg" alt="Chandigarh to Shimla Taxi"/></figure>
 					  </div>
@@ -183,7 +183,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-amritsar-taxi">
+					<a href="/one-way-taxi/chandigarh-one-way/chandigarh-to-amritsar-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/golden-temple5.jpg" alt="Chandigarh to Amritsar Taxi"/></figure>
 					  </div>

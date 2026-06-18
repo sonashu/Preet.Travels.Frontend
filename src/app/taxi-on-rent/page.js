@@ -114,7 +114,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/honda-amaze">
+					<a href="/taxi-on-rent/honda-amaze">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/honda-amaze11.jpg" alt="Honda Amaze"/></figure>
 					  </div>
@@ -131,7 +131,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/maruti-dzire">
+					<a href="/taxi-on-rent/maruti-dzire">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/maruti-dzire11.jpg" alt="Maruti Dzire"/></figure>
 					  </div>
@@ -148,7 +148,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/maruti-ertiga">
+					<a href="/taxi-on-rent/maruti-ertiga">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/maruti-ertiga.jpg" alt="Maruti Ertiga"/></figure>
 					  </div>
@@ -165,7 +165,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/innova-crysta">
+					<a href="/taxi-on-rent/innova-crysta">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/crysta21.jpg" alt="Innova Crysta"/></figure>
 					  </div>
@@ -182,7 +182,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/kia-carens">
+					<a href="/taxi-on-rent/kia-carens">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/kia-carens2.jpg" alt="Kia Carens"/></figure>
 					  </div>
@@ -199,7 +199,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/innova-hycross">
+					<a href="/taxi-on-rent/innova-hycross">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/hycross2.jpg" alt="Innova Hycross"/></figure>
 					  </div>

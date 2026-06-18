@@ -114,7 +114,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/12-seater-tempo-traveller">
+					<a href="/tempo-travellers/12-seater-tempo-traveller">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/12-seater3.jpg" alt="12 Seater Tempo Traveller"/></figure>
 					  </div>
@@ -131,7 +131,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/17-seater-tempo-traveller-">
+					<a href="/tempo-travellers/17-seater-tempo-traveller-">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/17seater.jpg" alt="17 Seater Tempo Traveller"/></figure>
 					  </div>
@@ -148,7 +148,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/12-seater-urbania-traveller">
+					<a href="/tempo-travellers/12-seater-urbania-traveller">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/urbania.jpg" alt="12 Seater Urbania Traveller"/></figure>
 					  </div>
@@ -165,7 +165,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/17-seater-urbania-traveller">
+					<a href="/tempo-travellers/17-seater-urbania-traveller">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/urbania-17-seater.jpg" alt="17 Seater Urbania Traveller"/></figure>
 					  </div>

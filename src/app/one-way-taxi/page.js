@@ -114,7 +114,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-one-way">
+					<a href="/one-way-taxi/chandigarh-one-way">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/chandigarh11.jpg" alt="Chandigarh One Way"/></figure>
 					  </div>
@@ -130,7 +130,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/amritsar-one-way">
+					<a href="/one-way-taxi/amritsar-one-way">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/golden-temple4.jpg" alt="Amritsar One Way"/></figure>
 					  </div>
@@ -146,7 +146,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/delhi-one-way">
+					<a href="/one-way-taxi/delhi-one-way">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/delhi7.jpg" alt="Delhi One Way"/></figure>
 					  </div>

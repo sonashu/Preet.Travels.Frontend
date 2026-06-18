@@ -114,7 +114,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/char-dham-uttarakhand">
+					<a href="/sacred-tours/char-dham-uttarakhand">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/kedarnath.jpg" alt="Char Dham (Uttarakhand)"/></figure>
 					  </div>
@@ -131,7 +131,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-with-vaishno-devi">
+					<a href="/sacred-tours/chandigarh-with-vaishno-devi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/vaishno-devi5.jpg" alt="Chandigarh with Vaishno Devi"/></figure>
 					  </div>
@@ -148,7 +148,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/devi-darshan-himachal">
+					<a href="/sacred-tours/devi-darshan-himachal">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/9-devi-darshan3.jpg" alt="Devi Darshan (Himachal)"/></figure>
 					  </div>
@@ -165,7 +165,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/gurudwara-darshan-punjab">
+					<a href="/sacred-tours/gurudwara-darshan-punjab">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/gurudwara-sahib.jpg" alt="Gurudwara Darshan (Punjab)"/></figure>
 					  </div>

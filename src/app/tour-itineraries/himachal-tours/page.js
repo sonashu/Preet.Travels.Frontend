@@ -97,7 +97,7 @@ export default function Page() {
 				<h1 class="title">Himachal Tours</h1>
 				<ul class="page-breadcrumb">
 					<li><a href="/">Home</a></li>
-					<li><a href="/">
+					<li><a href="/tour-itineraries">
 								Tour Itineraries</a></li>					<li>Himachal Tours</li>
 				</ul>
 			</div>
@@ -115,7 +115,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-with-shimla-manali-6-days-tour">
+					<a href="/tour-itineraries/himachal-tours/chandigarh-with-shimla-manali-6-days-tour">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/jibhi-1.jpg" alt="Chandigarh With Shimla Manali 6 Days Tour"/></figure>
 					  </div>
@@ -132,7 +132,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-kasol-manali-6-days-tour">
+					<a href="/tour-itineraries/himachal-tours/chandigarh-to-kasol-manali-6-days-tour">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/manali-7--.jpg" alt="Chandigarh to Kasol Manali 6 Days Tour"/></figure>
 					  </div>
@@ -149,7 +149,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-kasol-4-days-tour">
+					<a href="/tour-itineraries/himachal-tours/chandigarh-to-kasol-4-days-tour">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/kasol-6-.jpg" alt="Chandigarh to Kasol 4 Days Tour"/></figure>
 					  </div>
@@ -166,7 +166,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-dharamshala-4-days-tour">
+					<a href="/tour-itineraries/himachal-tours/chandigarh-to-dharamshala-4-days-tour">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/dharamshala-7--.jpg" alt="Chandigarh to Dharamshala 4 Days Tour"/></figure>
 					  </div>
@@ -183,7 +183,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-dalhousie-4-days-tour">
+					<a href="/tour-itineraries/himachal-tours/chandigarh-to-dalhousie-4-days-tour">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/dalhousie6.jpg" alt="Chandigarh to Dalhousie 4 Days Tour"/></figure>
 					  </div>
@@ -200,7 +200,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-shimla-manali-dharamshala-8-days-tour">
+					<a href="/tour-itineraries/himachal-tours/chandigarh-shimla-manali-dharamshala-8-days-tour">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/shimla14.jpg" alt="Chandigarh Shimla Manali Dharamshala 8 Days Tour"/></figure>
 					  </div>
@@ -217,7 +217,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-shimla-manali-5-days-tour">
+					<a href="/tour-itineraries/himachal-tours/chandigarh-shimla-manali-5-days-tour">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/manali19.jpg" alt="Chandigarh Shimla Manali 5 Days Tour"/></figure>
 					  </div>
@@ -234,7 +234,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-manali-3-days">
+					<a href="/tour-itineraries/himachal-tours/chandigarh-to-manali-3-days">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/manali-hadimba-temple.jpg" alt="Chandigarh to Manali 3 Days"/></figure>
 					  </div>
@@ -251,7 +251,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-shimla-manali-dharamshala-dalhousie-9-days">
+					<a href="/tour-itineraries/himachal-tours/chandigarh-to-shimla-manali-dharamshala-dalhousie-9-days">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/dharamshala-11.jpg" alt="Chandigarh to Shimla, Manali, Dharamshala, Dalhousie 9 Days"/></figure>
 					  </div>
@@ -268,7 +268,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-shimla-4-days-tour">
+					<a href="/tour-itineraries/himachal-tours/chandigarh-to-shimla-4-days-tour">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/jakhoo-temple-8.jpg" alt="Chandigarh to Shimla 4 Days Tour"/></figure>
 					  </div>
@@ -285,7 +285,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-manali-4-days-tour">
+					<a href="/tour-itineraries/himachal-tours/chandigarh-to-manali-4-days-tour">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/manali-7-image-7-.jpg" alt="Chandigarh to Manali 4 Days Tour"/></figure>
 					  </div>

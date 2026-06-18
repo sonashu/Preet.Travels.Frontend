@@ -2409,8 +2409,11 @@ Main Header
 }
 .main-header .logo img {
   max-width: 100%;
+  max-height: 50px;
+  width: auto;
   height: auto;
 }
+
 .main-header .main-box {
   position: relative;
   left: 0px;
@@ -3123,7 +3126,8 @@ Main Header
   padding: 5px 0;
 }
 .sticky-header .logo img {
-  max-height: 40px;
+  max-height: 38px;
+  width: auto;
 }
 .sticky-header .nav-outer {
   position: relative;
@@ -19993,4 +19997,10 @@ Sidebar
     padding-left: 0;
     margin-right: 0;
   }
+}
+
+.footer-style-two .logo img {
+  max-height: 55px;
+  width: auto;
+  height: auto;
 }

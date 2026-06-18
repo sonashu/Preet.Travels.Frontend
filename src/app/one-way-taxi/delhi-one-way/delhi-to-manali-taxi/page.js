@@ -1,13 +1,21 @@
-import React from 'react';
+'use client';
 
-export const metadata = {
-  title: "Delhi to Manali Taxi",
-  description: "Delhi to Manali Taxi"
-};
+import React, { useState, useEffect } from 'react';
+import { createPortal } from 'react-dom';
+import BookingForm from '@/components/BookingForm';
 
 export default function Page() {
+  const [mounted, setMounted] = useState(false);
+  const [portalTarget, setPortalTarget] = useState(null);
+
+  useEffect(() => {
+    setMounted(true);
+    setPortalTarget(document.getElementById('booking-form-placeholder'));
+  }, []);
+
   return (
-    <div dangerouslySetInnerHTML={{ __html: `
+    <>
+      <div dangerouslySetInnerHTML={{ __html: `
   
   <style>
 .contact-whatsapp {
@@ -98,8 +106,8 @@ export default function Page() {
 				<h1 class="title">Manali One Way Taxi</h1>
 				<ul class="page-breadcrumb">
 					<li><a href="/">Home</a></li>
-					<li><a class='home' href="/">
-								One Way Taxi</a></li><li><a class='home' href="/">
+					<li><a class='home' href="/one-way-taxi">
+								One Way Taxi</a></li><li><a class='home' href="/one-way-taxi/delhi-one-way">
 								Delhi One Way</a></li>					<li>Delhi to Manali Taxi</li>
 				</ul>
 			</div>
@@ -124,120 +132,7 @@ export default function Page() {
 								<a href="tel:+917087556736"><img src="/theme/images/call-now-icon.png" alt="Call Now for Booking"></a>
 							</div>
 						</div>
-						<!--<div class="comment-one">
-							<div class="comment-form">
-								<h3 class="comment-form__title">Book Delhi to Manali Taxi</h3>
-								<form id="contact_form" name="contact_form" class="" action="https://www.guptatravels.org/tour-booking-mail.php" method="get" onsubmit="alert('Thank you! Your message has been sent successfully.'); this.reset(); return false;">
-									<div class="row">
-										<input type="hidden" name="Tour" value="Manali One Way Taxi" size="20"> 
-									   										<script language="Javascript">
-											function validate1()
-											{
-												var valid = true;
-											if (document.item.Name.value == "")	
-												{
-													alert("Please enter Name");
-													document.item.Name.focus();
-													return false;
-												}
-											if (document.item.Email.value == "")	
-												{
-													alert("Please enter Email ID");
-													document.item.Email.focus();
-													return false;
-												}
-											if (document.item.Mobile.value == "")	
-												{
-													alert("Please enter Mobile No.");
-													document.item.Mobile.focus();
-													return false;
-												}
-											if (document.item.Pickup.value == "")	
-												{
-													alert("Please enter Date of Travel");
-													document.item.Pickup.focus();
-													return false;
-												}
-												
-											if (document.item.Adults.value == "Adults")	
-												{
-													alert("Please enter the Adults");
-													document.item.Adults.focus();
-													return false;
-												}
-												
-											if (document.item.letters_code.value == "")	
-												{
-													alert("Please enter the Characters Shown in Image");
-													document.item.letters_code.focus();
-													return false;
-												}
-											if (document.layers||document.getElementById||document.all)
-											{
-											if (document.item.Email.value != "Your_Email")	
-												{
-													var str=document.item.Email.value
-											var filter=/^([\w-]+(?:\.[\w-]+)*)@((?:[\w-]+\.)*\w[\w-]{0,66})\.([a-z]{2,6}(?:\.[a-z]{2})?)\$/i
-
-											if (filter.test(str))
-												return true;
-											else
-											{
-												alert("Please enter the correct Email");
-												document.item.Email.focus();
-												return false;
-
-											}
-												}
-											}
-											}
-											function CheckKeyCode()
-											{
-											   if( (event.keyCode == 189 || event.keyCode == 109 || event.keyCode == 9 || event.keyCode == 8 || event.keyCode == 190) ||
-
-												  (event.keyCode >= 48 && event.keyCode <= 57) || 
-												  (event.keyCode >= 96 && event.keyCode <= 105) ) {
-												return true;
-											 }
-											  else {
-												return false;
-
-											  }
-											}
-										</script>
-										 <div class="col-sm-6"> 
-											 <input type="text" name="Name" class="form-control" placeholder="Name" required>
-										 </div>
-										 <div class="col-sm-6"> 
-											 <input type="email" name="Email" class="form-control" placeholder="Email" required>
-										 </div>
-										 <div class="col-sm-6"> 
-											 <input type="text" name="Mobile" class="form-control" placeholder="Mobile" required>
-										 </div>  
-										 <div class="col-sm-6"> 
-											 <input type="text" name="Address" class="form-control" placeholder="Address/City" required>
-										 </div>  
-										 <div class="col-sm-6">
-											 <input type="text" name="Pickup" class="form-control" placeholder="Pick-Up Date" id="dpd2" required>
-										 </div>
-										 <div class="col-sm-3">
-											 <input type="text" name="Adults" class="form-control" placeholder="Adults" required>
-										 </div>
-										 <div class="col-sm-3">
-											 <input type="text" name="Children" class="form-control" placeholder="Children" required>
-										 </div>
-										 <div class="col-12">
-											<textarea name="Remarks" class="form-control required" rows="5" placeholder="Enter Message"></textarea>
-										 </div>
-										 <div class="col-sm-6 mt-2"> 
-											 
-										 </div>
-										 <div class="col-sm-6 mt-2"> 
-											<button type="submit" class="theme-btn btn-style-one" data-loading-text="Please wait..."><span class="btn-title">Submit</span></button>
-										 </div>									</div>
-								</form>
-							</div>
-						</div>-->
+						<div id="booking-form-placeholder"></div>
 					</div>
 				</div>
 				<div class="col-xl-4 col-lg-5">
@@ -245,7 +140,7 @@ export default function Page() {
 						<div class="sidebar__single sidebar__category">
 							<h3 class="sidebar__title">Delhi One Way</h3>
 							<ul class="sidebar__category-list list-unstyled">
-								<li  ><a href="/delhi-to-chandigarh-taxi"> Delhi to Chandigarh Taxi  </a></li><li  ><a href="/delhi-to-shimla-taxi"> Delhi to Shimla Taxi  </a></li><li class="active" ><a href="/"> Delhi to Manali Taxi  </a></li><li  ><a href="/delhi-to-amritsar-taxi"> Delhi to Amritsar Taxi  </a></li><li  ><a href="/delhi-to-jalandhar-taxi"> Delhi to Jalandhar Taxi  </a></li><li  ><a href="/delhi-to-ludhiana-taxi"> Delhi to Ludhiana Taxi  </a></li><li  ><a href="/delhi-to-jammu-taxi"> Delhi to Jammu Taxi  </a></li>							</ul>
+								<li  ><a href="/one-way-taxi/delhi-one-way/delhi-to-chandigarh-taxi"> Delhi to Chandigarh Taxi  </a></li><li  ><a href="/one-way-taxi/delhi-one-way/delhi-to-shimla-taxi"> Delhi to Shimla Taxi  </a></li><li class="active" ><a href="/one-way-taxi/delhi-one-way/delhi-to-manali-taxi"> Delhi to Manali Taxi  </a></li><li  ><a href="/one-way-taxi/delhi-one-way/delhi-to-amritsar-taxi"> Delhi to Amritsar Taxi  </a></li><li  ><a href="/one-way-taxi/delhi-one-way/delhi-to-jalandhar-taxi"> Delhi to Jalandhar Taxi  </a></li><li  ><a href="/one-way-taxi/delhi-one-way/delhi-to-ludhiana-taxi"> Delhi to Ludhiana Taxi  </a></li><li  ><a href="/one-way-taxi/delhi-one-way/delhi-to-jammu-taxi"> Delhi to Jammu Taxi  </a></li>							</ul>
 						</div>
 					</div>
 				</div>
@@ -303,5 +198,10 @@ export default function Page() {
 		
 		  <!-- Main Footer -->
 		  ` }} />
+      {mounted && portalTarget && createPortal(
+        <BookingForm tourName="Manali One Way Taxi" />,
+        portalTarget
+      )}
+    </>
   );
 }

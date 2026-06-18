@@ -97,7 +97,7 @@ export default function Page() {
 				<h1 class="title">Ladakh &amp; Spiti Tours</h1>
 				<ul class="page-breadcrumb">
 					<li><a href="/">Home</a></li>
-					<li><a href="/">
+					<li><a href="/tour-itineraries">
 								Tour Itineraries</a></li>					<li>Ladakh &amp; Spiti Tours</li>
 				</ul>
 			</div>
@@ -115,7 +115,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-leh-ladakh-11-days-tour">
+					<a href="/tour-itineraries/ladakh-and-spiti-tours/chandigarh-leh-ladakh-11-days-tour">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/leh-ladakh1.jpg" alt="Chandigarh Leh Ladakh 11 Days Tour"/></figure>
 					  </div>
@@ -132,7 +132,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-leh-ladakh-10-days-tour">
+					<a href="/tour-itineraries/ladakh-and-spiti-tours/chandigarh-leh-ladakh-10-days-tour">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/likir-gompa.jpg" alt="Chandigarh Leh Ladakh 10 Days Tour"/></figure>
 					  </div>
@@ -149,7 +149,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-spiti-tour-7-days">
+					<a href="/tour-itineraries/ladakh-and-spiti-tours/chandigarh-to-spiti-tour-7-days">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/spiti-valley_(2).jpg" alt="Chandigarh to Spiti Tour 7 Days"/></figure>
 					  </div>
@@ -166,7 +166,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/spiti-tour-10-days">
+					<a href="/tour-itineraries/ladakh-and-spiti-tours/spiti-tour-10-days">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/spiti1.jpg" alt="Spiti Tour 10 Days"/></figure>
 					  </div>

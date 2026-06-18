@@ -97,7 +97,7 @@ export default function Page() {
 				<h1 class="title">Delhi One Way</h1>
 				<ul class="page-breadcrumb">
 					<li><a href="/">Home</a></li>
-					<li><a href="/">
+					<li><a href="/one-way-taxi">
 								One Way Taxi</a></li>					<li>Delhi One Way</li>
 				</ul>
 			</div>
@@ -115,7 +115,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/delhi-to-chandigarh-taxi">
+					<a href="/one-way-taxi/delhi-one-way/delhi-to-chandigarh-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/chandigarh4.jpg" alt="Delhi to Chandigarh Taxi"/></figure>
 					  </div>
@@ -132,7 +132,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/delhi-to-shimla-taxi">
+					<a href="/one-way-taxi/delhi-one-way/delhi-to-shimla-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/shimla12.jpg" alt="Delhi to Shimla Taxi"/></figure>
 					  </div>
@@ -149,7 +149,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/delhi-to-manali-taxi">
+					<a href="/one-way-taxi/delhi-one-way/delhi-to-manali-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/manali15.jpg" alt="Delhi to Manali Taxi"/></figure>
 					  </div>
@@ -166,7 +166,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/delhi-to-amritsar-taxi">
+					<a href="/one-way-taxi/delhi-one-way/delhi-to-amritsar-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/golden-temple11.jpg" alt="Delhi to Amritsar Taxi"/></figure>
 					  </div>
@@ -183,7 +183,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/delhi-to-jalandhar-taxi">
+					<a href="/one-way-taxi/delhi-one-way/delhi-to-jalandhar-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/jalandhar.jpg" alt="Delhi to Jalandhar Taxi"/></figure>
 					  </div>
@@ -200,7 +200,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/delhi-to-ludhiana-taxi">
+					<a href="/one-way-taxi/delhi-one-way/delhi-to-ludhiana-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/ludhiana2.jpg" alt="Delhi to Ludhiana Taxi"/></figure>
 					  </div>
@@ -217,7 +217,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/delhi-to-jammu-taxi">
+					<a href="/one-way-taxi/delhi-one-way/delhi-to-jammu-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/jammu2.jpg" alt="Delhi to Jammu Taxi"/></figure>
 					  </div>

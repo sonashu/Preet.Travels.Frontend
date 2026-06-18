@@ -97,7 +97,7 @@ export default function Page() {
 				<h1 class="title">Kashmir Tours</h1>
 				<ul class="page-breadcrumb">
 					<li><a href="/">Home</a></li>
-					<li><a href="/">
+					<li><a href="/tour-itineraries">
 								Tour Itineraries</a></li>					<li>Kashmir Tours</li>
 				</ul>
 			</div>
@@ -115,7 +115,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-katra-vaishno-devi-3-days-tour">
+					<a href="/tour-itineraries/kashmir-tours/chandigarh-to-katra-vaishno-devi-3-days-tour">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/vaishno-devi--6--.jpg" alt="Chandigarh to Katra Vaishno Devi 3 Days Tour"/></figure>
 					  </div>
@@ -132,7 +132,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-to-katra-withkashmir7days-tour">
+					<a href="/tour-itineraries/kashmir-tours/chandigarh-to-katra-withkashmir7days-tour">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/katra-8--.jpg" alt="Chandigarh to Katra with Kashmir 7 Days Tour"/></figure>
 					  </div>
@@ -149,7 +149,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/srinagar-tour-from-chandigarh">
+					<a href="/tour-itineraries/kashmir-tours/srinagar-tour-from-chandigarh">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/kashmir4.jpg" alt="Srinagar Tour from Chandigarh"/></figure>
 					  </div>
@@ -166,7 +166,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/jammu-srinagar-gulmarg-sonmarg-pahalgam-tour-9-days">
+					<a href="/tour-itineraries/kashmir-tours/jammu-srinagar-gulmarg-sonmarg-pahalgam-tour-9-days">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/gulmarg.jpg" alt="Jammu Srinagar Gulmarg Sonmarg Pahalgam Tour 9 Days"/></figure>
 					  </div>
@@ -183,7 +183,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/chandigarh-amritsar-jammu-srinagar-8-days">
+					<a href="/tour-itineraries/kashmir-tours/chandigarh-amritsar-jammu-srinagar-8-days">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/kashmir13.jpg" alt="Chandigarh Amritsar Jammu Srinagar 8 Days"/></figure>
 					  </div>
@@ -200,7 +200,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/srinagar-gulmarg-pahalgam-amritsar-from-jammu">
+					<a href="/tour-itineraries/kashmir-tours/srinagar-gulmarg-pahalgam-amritsar-from-jammu">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/pahalgham.jpg" alt="Srinagar Gulmarg Pahalgam Amritsar from Jammu"/></figure>
 					  </div>
@@ -217,7 +217,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/jammu-to-srinagar-sonmarg-gulmarg-pahalgam-srinagar">
+					<a href="/tour-itineraries/kashmir-tours/jammu-to-srinagar-sonmarg-gulmarg-pahalgam-srinagar">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/sonmarg2.jpg" alt="Jammu to Srinagar, Sonmarg, Gulmarg, Pahalgam, Srinagar"/></figure>
 					  </div>
@@ -234,7 +234,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/srinagar-sonmarg-gulmarg-pahalgam-chandigarh-from-jammu">
+					<a href="/tour-itineraries/kashmir-tours/srinagar-sonmarg-gulmarg-pahalgam-chandigarh-from-jammu">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/gulmarg._.jpg" alt="Srinagar, Sonmarg, Gulmarg, Pahalgam, Chandigarh from Jammu"/></figure>
 					  </div>

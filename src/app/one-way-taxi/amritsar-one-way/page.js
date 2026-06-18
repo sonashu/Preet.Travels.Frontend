@@ -97,7 +97,7 @@ export default function Page() {
 				<h1 class="title">Amritsar One Way</h1>
 				<ul class="page-breadcrumb">
 					<li><a href="/">Home</a></li>
-					<li><a href="/">
+					<li><a href="/one-way-taxi">
 								One Way Taxi</a></li>					<li>Amritsar One Way</li>
 				</ul>
 			</div>
@@ -115,7 +115,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/amritsar-to-delhi-taxi">
+					<a href="/one-way-taxi/amritsar-one-way/amritsar-to-delhi-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/delhi9.jpg" alt="Amritsar to Delhi Taxi"/></figure>
 					  </div>
@@ -132,7 +132,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/amritsar-to-chandigarh-taxi">
+					<a href="/one-way-taxi/amritsar-one-way/amritsar-to-chandigarh-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/chandigarh12.jpg" alt="Amritsar to Chandigarh Taxi"/></figure>
 					  </div>
@@ -149,7 +149,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/amritsar-to-jammu-taxi">
+					<a href="/one-way-taxi/amritsar-one-way/amritsar-to-jammu-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/jammu1.jpg" alt="Amritsar to Jammu Taxi"/></figure>
 					  </div>
@@ -166,7 +166,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/amritsar-to-katra-taxi">
+					<a href="/one-way-taxi/amritsar-one-way/amritsar-to-katra-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/katra1.jpg" alt="Amritsar to Katra Taxi"/></figure>
 					  </div>
@@ -183,7 +183,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/amritsar-to-dharamshala-taxi">
+					<a href="/one-way-taxi/amritsar-one-way/amritsar-to-dharamshala-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/dharamshala-1.jpg" alt="Amritsar to Dharamshala Taxi"/></figure>
 					  </div>
@@ -200,7 +200,7 @@ export default function Page() {
 			  <!-- Service Block -->
 			  <div class="service-block-three">
 				<div class="inner-box">
-					<a href="/amritsar-to-manali-taxi">
+					<a href="/one-way-taxi/amritsar-one-way/amritsar-to-manali-taxi">
 					  <div class="image-box">
 						<figure class="image"><img src="/images/manali14.jpg" alt="Amritsar to Manali Taxi"/></figure>
 					  </div>
