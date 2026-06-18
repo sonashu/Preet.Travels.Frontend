@@ -1,0 +1,20 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  /* config options here */
+  async redirects() {
+    return [
+      {
+        source: '/:path*/index.html',
+        destination: '/:path*',
+        permanent: true,
+      },
+      {
+        source: '/:path*.html',
+        destination: '/:path*',
+        permanent: true,
+      },
+    ]
+  }
+};
+
+export default nextConfig;
